@@ -1,0 +1,112 @@
+﻿namespace Network_prog1
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            label1 = new Label();
+            txtUrl = new TextBox();
+            label2 = new Label();
+            txtResult = new TextBox();
+            btnSend = new Button();
+            SuspendLayout();
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 15F);
+            label1.Location = new Point(12, 19);
+            label1.Name = "label1";
+            label1.Size = new Size(163, 35);
+            label1.TabIndex = 0;
+            label1.Text = "Введите URL:";
+            // 
+            // txtUrl
+            // 
+            txtUrl.Font = new Font("Segoe UI", 13F);
+            txtUrl.Location = new Point(197, 20);
+            txtUrl.Multiline = true;
+            txtUrl.Name = "txtUrl";
+            txtUrl.Size = new Size(442, 42);
+            txtUrl.TabIndex = 1;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 15F);
+            label2.Location = new Point(16, 91);
+            label2.Name = "label2";
+            label2.Size = new Size(136, 35);
+            label2.TabIndex = 2;
+            label2.Text = "Результат: ";
+            // 
+            // txtResult
+            // 
+            txtResult.Location = new Point(16, 144);
+            txtResult.Multiline = true;
+            txtResult.Name = "txtResult";
+            txtResult.ReadOnly = true;
+            txtResult.ScrollBars = ScrollBars.Vertical;
+            txtResult.Size = new Size(785, 295);
+            txtResult.TabIndex = 3;
+            // 
+            // btnSend
+            // 
+            btnSend.Font = new Font("Segoe UI", 12F);
+            btnSend.Location = new Point(667, 19);
+            btnSend.Name = "btnSend";
+            btnSend.Size = new Size(134, 43);
+            btnSend.TabIndex = 4;
+            btnSend.Text = "Запрос";
+            btnSend.UseVisualStyleBackColor = true;
+            btnSend.Click += btnSend_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(813, 461);
+            Controls.Add(btnSend);
+            Controls.Add(txtResult);
+            Controls.Add(label2);
+            Controls.Add(txtUrl);
+            Controls.Add(label1);
+            Name = "Form1";
+            Text = "Form1";
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label label1;
+        private TextBox txtUrl;
+        private Label label2;
+        private TextBox txtResult;
+        private Button btnSend;
+    }
+}
